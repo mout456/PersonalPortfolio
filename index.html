@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Syeda Maryam Fatima | Software Engineering Student &amp; Web Developer</title>
+  <meta name="description" content="Portfolio of Syeda Maryam Fatima, BSc Software Engineering student at UET Taxila. Web developer working with HTML, CSS, JavaScript, React and Python.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="nav" id="top">
+    <a class="brand" href="#top">Maryam Fatima</a>
+    <button class="menu-btn" id="menuBtn" aria-label="Open menu" aria-expanded="false">Menu</button>
+    <nav id="navLinks">
+      <a href="#about">About</a>
+      <a href="#experience">Experience</a>
+      <a href="#projects">Projects</a>
+      <a href="#skills">Skills</a>
+      <a href="#contact" class="nav-cta">Contact</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="hero-text">
+        <p class="hello">Hi, I'm</p>
+        <h1>Syeda Maryam Fatima</h1>
+        <p class="role">Software Engineering student and web developer, building clean, responsive apps with JavaScript, React and Python.</p>
+        <div class="hero-actions">
+          <a class="btn primary" href="#projects">View my projects</a>
+          <a class="btn ghost" href="https://www.linkedin.com/in/syedamaryamfatima325" target="_blank" rel="noopener">LinkedIn profile</a>
+        </div>
+        <ul class="facts">
+          <li><strong>7</strong> projects built</li>
+          <li><strong>2</strong> internships in 2026</li>
+          <li><strong>UET Taxila</strong> BSc Software Engineering</li>
+        </ul>
+      </div>
+      <div class="hero-photo">
+        <img src="images/profile.jpg" alt="Portrait of Syeda Maryam Fatima" width="420" height="420">
+      </div>
+    </section>
+
+    <section id="about" class="section">
+      <h2>About me</h2>
+      <div class="about-grid">
+        <p>I'm a Software Engineering student at the University of Engineering and Technology, Taxila, based in Islamabad. I enjoy turning ideas into working software, from interactive web apps to database-backed desktop systems.</p>
+        <p>This year I completed an internship in the Network Section of the Ministry of Foreign Affairs and a Web and App Development internship at Inquisitors Society. Both gave me hands-on experience in professional teams.</p>
+        <div class="edu">
+          <h3>Education</h3>
+          <ul>
+            <li><strong>BSc Software Engineering</strong><span>University of Engineering and Technology, Taxila</span></li>
+            <li><strong>FSc Pre-Medical (Add Maths)</strong><span>Punjab Group of Colleges</span></li>
+            <li><strong>Matric</strong><span>I.M.C.G F-10/2, Islamabad</span></li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section id="experience" class="section tint">
+      <h2>Experience</h2>
+      <div class="timeline">
+        <article>
+          <span class="date">Aug 2026 – Sep 2026</span>
+          <h3>Network Intern</h3>
+          <p class="org">Ministry of Foreign Affairs, Government of Pakistan · Islamabad</p>
+          <ul>
+            <li>Completed an internship in the Network Section.</li>
+            <li>Worked on assigned tasks involving Ministry web portal operations.</li>
+            <li>Gained practical exposure to the Content Management System (CMS).</li>
+          </ul>
+        </article>
+        <article>
+          <span class="date">Jul 2026 – Sep 2026</span>
+          <h3>Web and App Development Intern</h3>
+          <p class="org">Inquisitors Society · Lahore</p>
+          <ul>
+            <li>Gained practical experience in web development, prompt engineering, leadership and professional communication.</li>
+            <li>Worked collaboratively on technical projects and followed professional development practices.</li>
+            <li>Built the Quiz App during the internship.</li>
+          </ul>
+        </article>
+      </div>
+    </section>
+
+    <section id="projects" class="section">
+      <h2>Projects</h2>
+      <p class="lead">Semester and internship projects. Press <em>Watch demo</em> on any card to see it in action.</p>
+      <div class="filters" id="filters" role="group" aria-label="Filter projects">
+        <button class="chip active" data-filter="all">All</button>
+        <button class="chip" data-filter="web">Web</button>
+        <button class="chip" data-filter="react">React</button>
+        <button class="chip" data-filter="desktop">Desktop and DSA</button>
+      </div>
+      <div class="grid" id="projectGrid"></div>
+    </section>
+
+    <section id="skills" class="section tint">
+      <h2>Skills and certifications</h2>
+      <div class="skills-grid">
+        <div>
+          <h3>Technical skills</h3>
+          <div class="tags" id="skillTags"></div>
+        </div>
+        <div>
+          <h3>Certifications</h3>
+          <ul class="certs">
+            <li>AI for Business Professionals</li>
+            <li>CS50's Introduction to Cybersecurity</li>
+            <li>Essentials of MS Excel: Formulas and Functions</li>
+            <li>JavaScript Essentials 1</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact" class="section">
+      <h2>Get in touch</h2>
+      <p class="lead">Open to internships and junior developer opportunities. Send me a message and I'll reply by email.</p>
+      <div class="contact-grid">
+        <form id="contactForm">
+          <label>Your name<input type="text" id="cName" required autocomplete="name"></label>
+          <label>Your email<input type="email" id="cEmail" required autocomplete="email"></label>
+          <label>Message<textarea id="cMsg" rows="5" required></textarea></label>
+          <button class="btn primary" type="submit">Send message</button>
+          <p class="form-note" id="formNote" role="status"></p>
+        </form>
+        <div class="contact-card">
+          <h3>Contact details</h3>
+          <p><a href="mailto:syedamf2005@gmail.com">syedamf2005@gmail.com</a></p>
+          <p><a href="https://www.linkedin.com/in/syedamaryamfatima325" target="_blank" rel="noopener">linkedin.com/in/syedamaryamfatima325</a></p>
+          <p><a href="https://github.com/mout456" target="_blank" rel="noopener">github.com/mout456</a></p>
+          <p class="muted">Islamabad, Pakistan</p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <p>&copy; <span id="year"></span> Syeda Maryam Fatima. Built with HTML, CSS and JavaScript.</p>
+    <a href="#top">Back to top</a>
+  </footer>
+
+  <div class="modal" id="modal" aria-hidden="true">
+    <div class="modal-box" role="dialog" aria-modal="true" aria-labelledby="mTitle">
+      <button class="modal-close" id="modalClose" aria-label="Close demo">Close</button>
+      <h3 id="mTitle"></h3>
+      <div class="modal-stage" id="mStage"></div>
+      <p id="mDesc"></p>
+      <div class="tags" id="mTags"></div>
+      <a class="btn primary" id="mLink" target="_blank" rel="noopener" hidden>View source code</a>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
